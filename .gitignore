@@ -1,0 +1,4 @@
+__pycache__/
+site/
+fixtures/prices.json
+data/local_issues.json

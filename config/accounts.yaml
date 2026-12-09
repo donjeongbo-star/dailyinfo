@@ -1,0 +1,52 @@
+# ================================================================
+#  AI 글쓰기·게시 설정 (오늘의 돈정보 데이터 → 블로그·쓰레드·인스타·네이버)
+#  매일 06:10 데이터 수집 → AI가 글 작성·채점 → 사장님 카톡으로 검수 요청
+#  → 승인(또는 90점 이상 자동)된 글을 아래 시간에 게시
+# ================================================================
+
+settings:
+  timezone: Asia/Seoul
+  model: claude-sonnet-5-5
+  blog_min_chars: 1500           # 데이터 기반 글이라 억지로 늘리지 않음
+  similarity_threshold: 0.45
+  research: false                # 데이터 계정은 공공데이터가 곧 근거 (웹 검색 불필요)
+  quality:
+    min_score: 80                # 80점 미만은 재작성, 그래도 미달이면 버림
+    max_rewrites: 2
+    max_topics: 3
+  auto_approve:
+    enabled: true                # 처음 2주는 false 추천 (전부 직접 검수)
+    min_score: 90
+    min_each: {accuracy: 90, compliance: 90, usefulness: 85, seo: 80, readability: 80}
+  coupang_disclosure: "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+
+accounts:
+  - id: national
+    name: 오늘의 돈정보
+    data_region: 전국            # config.yaml 의 content.regions 에 있는 값
+    persona: "매일 정부·지자체 공고와 청약 공고를 챙겨 보는 생활 정보 에디터. 어려운 공고문을 '그래서 나는 받을 수 있나?' 기준으로 쉽게 풀어줌. 지역 혜택은 그 지역 주민 입장에서 씀"
+    categories: [지원금, 청약, 청년정책, 생활 최저가]
+    posts_per_day: 2             # 하루 2개 (두 번째 글은 4시간 뒤 시간대). 최대 3
+    coupang: true                # 최저가 글에만 상품 링크 (정보 글엔 자동으로 안 넣음)
+    channels:
+      blogger:                   # 무료 구글 블로그 (워드프레스가 있으면 wordpress 로 바꿔도 됨)
+        enabled: true
+        time: "09:30"
+        blog_id_env: BLOGGER_BLOG_ID
+        client_id_env: GOOGLE_CLIENT_ID
+        client_secret_env: GOOGLE_CLIENT_SECRET
+        refresh_token_env: BLOGGER_REFRESH_TOKEN
+      threads:
+        enabled: true
+        time: "12:20"
+        user_id_env: THREADS_USER_ID
+        token_env: THREADS_TOKEN
+      instagram:
+        enabled: true
+        time: "19:00"
+        user_id_env: IG_USER_ID
+        token_env: IG_TOKEN
+      naver:
+        enabled: true            # 공식 API가 없어 '복사용 초안 + 카톡 알림'
+        time: "20:00"
+        blog_id: ""

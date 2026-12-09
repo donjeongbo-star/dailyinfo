@@ -1,0 +1,70 @@
+name: 2. 승인된 글 게시
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # 30분마다 게시 시간 확인
+  issues:
+    types: [labeled]
+  issue_comment:
+    types: [created]          # 이슈에 '승인' / '반려' 댓글
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # 댓글은 저장소 주인이 쓴 '승인'/'반려'만 반응 (봇 댓글·남의 댓글 무시)
+    if: >-
+      github.event_name != 'issue_comment' ||
+      (github.event.comment.author_association == 'OWNER' &&
+       (startsWith(github.event.comment.body, '승인') || startsWith(github.event.comment.body, '반려')))
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
+      KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+      KAKAO_TOKEN_PASS: ${{ secrets.KAKAO_TOKEN_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 댓글 → 라벨
+        if: github.event_name == 'issue_comment'
+        env:
+          BODY: ${{ github.event.comment.body }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          case "$BODY" in
+            승인*) gh issue edit "$NUM" --add-label "승인" ;;
+            반려*) gh issue edit "$NUM" --add-label "반려" ;;
+          esac
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 게시
+        env:
+          # ↓ config/accounts.yaml 에 적은 *_env 이름을 전부 연결
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python -m autospin.cli publish
+      - name: 기록 저장
+        if: always()
+        run: |
+          git config user.name "donjeongbo-bot"
+          git config user.email "donjeongbo-bot@users.noreply.github.com"
+          git add queue data
+          git diff --cached --quiet || git commit -m "publish: $(date -u +%FT%H%M)"
+          git pull --rebase && git push

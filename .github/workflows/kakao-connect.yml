@@ -1,0 +1,41 @@
+name: 카톡 연결 (처음 1번만)
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "kakao-auth 페이지에서 복사한 코드"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 연결
+        env:
+          CODE: ${{ inputs.code }}
+          KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_TOKEN_PASS: ${{ secrets.KAKAO_TOKEN_PASS }}
+        run: |
+          echo "::add-mask::$CODE"
+          python -m autospin.kakao_me connect "$CODE"
+      - name: 암호화된 토큰 저장
+        run: |
+          git config user.name "donjeongbo-bot"
+          git config user.email "donjeongbo-bot@users.noreply.github.com"
+          git add data/kakao_token.enc
+          git commit -m "kakao connected"
+          git pull --rebase && git push

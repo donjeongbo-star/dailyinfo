@@ -1,0 +1,59 @@
+# ================================================================
+#  오늘의 돈정보 — 매일 아침 자동 갱신되는 생활 데이터 사이트
+#   · 청약: 접수 일정·분양가·규제 분석
+#   · 청년: 내 나이·지역에 맞는 지원금, 마감 임박 순
+#   · 최저가: 매일 가격 기록 → 역대 최저가·평소 대비 할인율
+# ================================================================
+
+site:
+  name: 오늘의 돈정보
+  base_url: "https://donjeongbo-star.github.io/dailyinfo"   # GitHub Pages 주소 (또는 개인 도메인)
+  description: "청약 일정, 청년 지원금, 생필품·가전 최저가를 매일 아침 자동으로 정리합니다"
+  adsense_client: ""          # 애드센스 승인 후 ca-pub-xxxx 입력
+  google_verification: ""     # 구글 서치콘솔 HTML 태그의 content="..." 안의 값
+  naver_verification: ""      # 네이버 서치어드바이저 HTML 태그의 content="..." 안의 값
+  coupang_disclosure: "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+
+# ---------------- 구독자 모으기 (단계별) ----------------
+kakao:
+  channel_url: ""             # 카카오톡 채널 친구추가 주소 (예: https://pf.kakao.com/_xxxxx/friend) — 넣으면 모든 페이지 하단에 버튼
+  stage: 1                    # 1 = 무료(포스트·웰컴 문구 자동 생성) / 2 = 유료 발송일에 발송문 생성 + 내 폰으로 알림
+  send_days: [mon, thu]       # 2단계 발송 요일 (매일 보내려면 [mon, tue, wed, thu, fri, sat, sun])
+  my_region: ""               # (선택) 카톡 문구 페이지에서 맨 위에 보여줄 지역. 비우면 전국 문구가 먼저
+  contact: "채널 1:1 채팅"    # 광고성 메시지 필수 표기(연락처)
+
+webpush:                      # 앱 설치 없는 휴대폰 알림 (OneSignal 무료, 자동 발송)
+  onesignal_app_id: ""        # OneSignal 앱 ID (REST API 키는 GitHub Secret ONESIGNAL_REST_KEY)
+  send_time: "08:00"          # 매일 이 시간(한국시간)에 지역별 알림 예약
+  include_prices: false       # 최저가(쿠팡)를 알림에 넣으면 광고성 → 기본은 꺼둠
+
+openchat:
+  url: ""                     # 카카오톡 오픈채팅방 주소 (예: https://open.kakao.com/o/xxxx) — 넣으면 하단 버튼
+
+telegram:                     # (선택) 쓰지 않으면 비워두세요
+  national: ""
+  regions: {}
+
+content:                      # AI 글쓰기(블로그·쓰레드·인스타) 글감 범위 — 계정 설정은 config/accounts.yaml
+  regions: [전국]             # 전국 = 중앙정부 혜택·전국 청년정책·전 지역 청약·각 지역 마감 임박 혜택을 섞어서
+                              # 지역 전용 계정을 추가하려면 [전국, 서울] 처럼 넣고 accounts.yaml 에 data_region: 서울 계정 추가
+
+cheongyak:
+  keep_days_after_close: 7    # 마감 후 7일까지 목록에 남김 (개별 페이지는 계속 유지 → 검색 유입)
+
+youth:
+  closing_soon_days: 7        # 마감 7일 이내면 '마감 임박'
+
+# 최저가 추적 품목 — 네이버 쇼핑에서 매일 최저가 기록
+#  must: 상품명에 꼭 있어야 하는 단어 / exclude: 있으면 제외 / min_price: 이보다 싼 건 미끼·부품으로 보고 제외
+prices:
+  - {id: shin-ramen-40, name: "신라면 40봉", query: "신라면 40봉", must: ["신라면"], exclude: ["컵", "큰사발", "블랙", "건면"], min_price: 25000, category: 생필품}
+  - {id: bibigo-rice-24, name: "햇반 210g 24개", query: "햇반 210g 24개", must: ["햇반", "210"], exclude: ["잡곡", "흑미", "현미"], min_price: 15000, category: 생필품}
+  - {id: samdasoo-2l-12, name: "삼다수 2L 12병", query: "제주삼다수 2L 12병", must: ["삼다수", "2L"], exclude: ["500"], min_price: 8000, category: 생필품}
+  - {id: tissue-30, name: "물티슈·화장지 30롤", query: "화장지 30롤 3겹", must: ["30롤"], exclude: ["키친"], min_price: 10000, category: 생필품}
+  - {id: laundry-pod, name: "세탁세제 캡슐 대용량", query: "세탁세제 캡슐 100개", must: ["캡슐"], exclude: ["식기"], min_price: 15000, category: 생필품}
+  - {id: humidifier, name: "가열식 가습기", query: "가열식 가습기", must: ["가습기"], exclude: ["필터", "부품", "리필"], min_price: 30000, category: 겨울가전}
+  - {id: electric-blanket, name: "전기요 더블", query: "전기요 더블", must: ["전기요"], exclude: ["커버"], min_price: 20000, category: 겨울가전}
+  - {id: airfryer-oven, name: "오븐형 에어프라이어", query: "오븐형 에어프라이어 15L", must: ["에어프라이어"], exclude: ["종이", "호일", "용기"], min_price: 50000, category: 주방가전}
+  - {id: robot-vacuum, name: "물걸레 로봇청소기", query: "물걸레 자동세척 로봇청소기", must: ["로봇청소기"], exclude: ["필터", "걸레패드", "부품", "소모품"], min_price: 200000, category: 청소가전}
+  - {id: cordless-vacuum, name: "무선청소기", query: "무선청소기", must: ["청소기"], exclude: ["배터리", "필터", "거치대", "헤드"], min_price: 80000, category: 청소가전}

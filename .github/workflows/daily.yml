@@ -1,0 +1,73 @@
+name: 1. 매일 아침 (데이터·사이트·AI 글쓰기·검수 요청)
+
+on:
+  schedule:
+    - cron: "10 21 * * *"   # 매일 06:10 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
+      KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+      KAKAO_TOKEN_PASS: ${{ secrets.KAKAO_TOKEN_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra   # 카드뉴스 굵은 글꼴(Black)
+      - run: pip install -r requirements.txt
+      - name: ① 데이터 수집·사이트 생성
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          YOUTH_API_KEY: ${{ secrets.YOUTH_API_KEY }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+        run: python -m dailyinfo.main
+      - name: ② AI 글쓰기·채점 → 검수 요청
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          KAKAO_DEFER: "1"
+        run: python -m autospin.cli generate --date "$(TZ=Asia/Seoul date +%F)" || echo "일부 글 생성 실패 (카톡으로 알림)"
+      - name: ③ 검수 페이지
+        run: python -m autospin.review
+      - name: 기록 저장
+        if: always()
+        run: |
+          git config user.name "donjeongbo-bot"
+          git config user.email "donjeongbo-bot@users.noreply.github.com"
+          git add data queue
+          git diff --cached --quiet || git commit -m "daily: $(date -u +%F)"
+          git pull --rebase && git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: ④ 사장님 카톡으로 검수 알림
+        run: |
+          python -m autospin.kakao_me flush
+          git add data && (git diff --cached --quiet || (git commit -m "kakao token" && git pull --rebase && git push))
