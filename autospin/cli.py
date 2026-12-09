@@ -201,7 +201,7 @@ def cmd_generate(cfg: config.Config, date_str: str | None, only: str | None) -> 
     target = (datetime.fromisoformat(date_str).date() if date_str else (_now(tz) + timedelta(days=1)).date())
     hist, queue = History(), make_queue()
     writer = make_writer(cfg.settings.get("model", "claude-sonnet-5-5"), today=_now(tz).date(),
-                         provider=cfg.settings.get("provider", ""))
+                         provider=cfg.settings.get("provider", ""), drafts_date=str(target))
     print(f"✍ 글쓰기 AI: {type(writer).__name__} {getattr(writer, 'model', '')}")
     seeds = _load_seeds()
     threshold = float(cfg.settings.get("similarity_threshold", 0.45))
@@ -232,7 +232,11 @@ def cmd_generate(cfg: config.Config, date_str: str | None, only: str | None) -> 
                 tried: list[str] = []
                 art = review = research = topic = None
                 for topic_try in range(int(q.get("max_topics", 3))):
-                    if acc.data_region:
+                    if hasattr(writer, "next_topic"):
+                        # Claude 예약 작업이 미리 써 둔 글: 그 주제 그대로
+                        topic, category, research = writer.next_topic(acc.id, tried)
+                        tried.append(topic["source_id"])
+                    elif acc.data_region:
                         # 오늘의 돈정보 데이터 피드: 실제 공공데이터가 곧 리서치 (지어낼 게 없음)
                         topic, category, research = _next_data_topic(acc, hist, existing, tried)
                         tried.append(topic["source_id"])

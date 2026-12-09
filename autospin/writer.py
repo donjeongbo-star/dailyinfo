@@ -331,11 +331,19 @@ class MockWriter:
         }
 
 
-def make_writer(model: str, today: date | None = None, provider: str = ""):
-    """provider: gemini | claude | (빈칸이면 자동: Gemini 키가 있으면 무료 Gemini, 없으면 Claude)."""
+def make_writer(model: str, today: date | None = None, provider: str = "", drafts_date: str = ""):
+    """provider: drafts | gemini | claude | (빈칸이면 자동)
+    자동 순서: ① Claude 예약 작업이 써 둔 글(drafts/<날짜>) ② Gemini 무료 키 ③ Claude API 키."""
+    provider = (provider or os.environ.get("AI_PROVIDER", "")).lower()
+    if drafts_date and provider in ("", "drafts"):
+        from .drafts import DraftWriter, finals
+        if finals(drafts_date):
+            return DraftWriter(drafts_date)
+        if provider == "drafts":
+            raise WriterError(f"drafts/{drafts_date} 에 완성된 글이 없습니다")
+        print("  · Claude 예약 작업 글이 없어 예비 AI로 씁니다")
     if os.environ.get("AUTOSPIN_DRY_RUN"):
         return MockWriter()
-    provider = (provider or os.environ.get("AI_PROVIDER", "")).lower()
     if not provider:
         provider = "gemini" if os.environ.get("GEMINI_API_KEY") else "claude"
     if provider == "gemini":

@@ -1,4 +1,4 @@
-name: 1. 매일 아침 (데이터·사이트·AI 글쓰기·검수 요청)
+name: 1. 매일 아침 (데이터 수집·사이트)
 
 on:
   schedule:
@@ -41,15 +41,7 @@ jobs:
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
           ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
         run: python -m dailyinfo.main
-      - name: ② AI 글쓰기·채점 → 검수 요청
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
-          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
-          KAKAO_DEFER: "1"
-        run: python -m autospin.cli generate --date "$(TZ=Asia/Seoul date +%F)" || echo "일부 글 생성 실패 (카톡으로 알림)"
-      - name: ③ 검수 페이지
+      - name: 검수 페이지 유지 (어제 대기 글)
         run: python -m autospin.review
       - name: 기록 저장
         if: always()
