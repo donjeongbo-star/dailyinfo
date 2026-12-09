@@ -117,6 +117,7 @@ def notify(text: str, url: str, button: str = "열기") -> bool:
         box = json.loads(OUTBOX.read_text(encoding="utf-8")) if OUTBOX.exists() else []
         box.append({"text": text, "url": url, "button": button})
         OUTBOX.parent.mkdir(parents=True, exist_ok=True)
+        OUTBOX.parent.mkdir(parents=True, exist_ok=True)
         OUTBOX.write_text(json.dumps(box, ensure_ascii=False), encoding="utf-8")
         print("  · 카톡 알림 보관 (배포 후 발송)")
         return True

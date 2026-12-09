@@ -71,6 +71,7 @@ class LocalQueue:
         self.data = json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {"issues": []}
 
     def _save(self):
+        self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(self.data, ensure_ascii=False, indent=1), encoding="utf-8")
 
     def file_url(self, rel: str, raw: bool = False) -> str:
