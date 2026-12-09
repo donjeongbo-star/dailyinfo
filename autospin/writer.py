@@ -233,6 +233,62 @@ risks에는 '사람이 꼭 확인해야 할 문장'을 원문 그대로 적어�
         return self._ask(system, prompt, 10000)
 
 
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+
+
+class GeminiWriter(ClaudeWriter):
+    """구글 Gemini 무료 등급으로 같은 글쓰기 흐름을 실행 (프롬프트·채점 기준은 Claude와 동일).
+    무료 등급은 분당 요청 수가 적어서 호출 사이에 쉬고, 429가 오면 기다렸다 다시 시도한다."""
+
+    MIN_GAP = 13  # 초 — 분당 5회 이하
+
+    def __init__(self, model: str = "", api_key: str | None = None, today: date | None = None):
+        self.model = model or os.environ.get("GEMINI_MODEL", "gemini-3.5-flash")
+        self.api_key = api_key or os.environ.get("GEMINI_API_KEY", "")
+        self.today = today or date.today()
+        self._last = 0.0
+        if not self.api_key:
+            raise WriterError("GEMINI_API_KEY 시크릿이 없습니다")
+
+    def _call(self, body: dict) -> dict:
+        import time
+        from .http import HttpError
+        for attempt in range(5):
+            wait = self.MIN_GAP - (time.time() - self._last)
+            if wait > 0:
+                time.sleep(wait)
+            self._last = time.time()
+            try:
+                return http.request("POST", GEMINI_URL.format(model=self.model),
+                                    headers={"x-goog-api-key": self.api_key}, json_body=body, timeout=600, retries=1)
+            except HttpError as e:
+                if e.status in (429, 500, 503) and attempt < 4:
+                    print(f"  · Gemini {e.status} → {30 * (attempt + 1)}초 쉬고 다시")
+                    time.sleep(30 * (attempt + 1))
+                    continue
+                raise WriterError(f"Gemini 오류 {e.status}: {e.body[:300]}") from e
+        raise WriterError("Gemini 재시도 초과")
+
+    def _ask(self, system: str, prompt: str, max_tokens: int = 8000, web_search: int = 0):
+        body = {
+            "systemInstruction": {"parts": [{"text": system}]},
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            # 생각(thinking) 토큰도 출력 한도에 들어가서 넉넉히
+            "generationConfig": {"maxOutputTokens": max(16000, max_tokens * 2), "responseMimeType": "application/json"},
+        }
+        resp = self._call(body)
+        cands = resp.get("candidates") or []
+        if not cands:
+            raise WriterError(f"Gemini 응답이 비었습니다: {str(resp)[:300]}")
+        parts = (cands[0].get("content") or {}).get("parts") or []
+        text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+        self.usage = resp.get("usageMetadata", {})
+        try:
+            return _extract_json(text)
+        except json.JSONDecodeError as e:
+            raise WriterError(f"AI가 잘못된 JSON을 보냈습니다: {e}\n{text[:500]}") from e
+
+
 class MockWriter:
     """API 키 없이 흐름을 시험하는 가짜 작가 (드라이런용)."""
 
@@ -275,7 +331,13 @@ class MockWriter:
         }
 
 
-def make_writer(model: str, today: date | None = None):
+def make_writer(model: str, today: date | None = None, provider: str = ""):
+    """provider: gemini | claude | (빈칸이면 자동: Gemini 키가 있으면 무료 Gemini, 없으면 Claude)."""
     if os.environ.get("AUTOSPIN_DRY_RUN"):
         return MockWriter()
+    provider = (provider or os.environ.get("AI_PROVIDER", "")).lower()
+    if not provider:
+        provider = "gemini" if os.environ.get("GEMINI_API_KEY") else "claude"
+    if provider == "gemini":
+        return GeminiWriter(today=today)
     return ClaudeWriter(model, today=today)

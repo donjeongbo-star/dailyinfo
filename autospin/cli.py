@@ -200,7 +200,9 @@ def cmd_generate(cfg: config.Config, date_str: str | None, only: str | None) -> 
     tz = ZoneInfo(cfg.settings.get("timezone", "Asia/Seoul"))
     target = (datetime.fromisoformat(date_str).date() if date_str else (_now(tz) + timedelta(days=1)).date())
     hist, queue = History(), make_queue()
-    writer = make_writer(cfg.settings.get("model", "claude-sonnet-5-5"), today=_now(tz).date())
+    writer = make_writer(cfg.settings.get("model", "claude-sonnet-5-5"), today=_now(tz).date(),
+                         provider=cfg.settings.get("provider", ""))
+    print(f"✍ 글쓰기 AI: {type(writer).__name__} {getattr(writer, 'model', '')}")
     seeds = _load_seeds()
     threshold = float(cfg.settings.get("similarity_threshold", 0.45))
     disclosure = cfg.settings.get("coupang_disclosure", "")
