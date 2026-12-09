@@ -89,6 +89,8 @@ def fetch_lowest(item: dict) -> dict | None:
     """품목 하나의 오늘 최저가 (조건 맞는 판매처 중 가장 싼 곳)."""
     if DRY:
         rows = _fixture("prices.json").get(item["id"], [])
+    elif not (os.environ.get("NAVER_CLIENT_ID") and os.environ.get("NAVER_CLIENT_SECRET")):
+        return None  # 네이버 쇼핑 검색 API는 2026-07-31 종료 → 키 없으면 조용히 건너뜀 (참가격으로 교체 예정)
     else:
         resp = http.request("GET", NAVER_SHOP, params={"query": item["query"], "display": 100, "sort": "sim"},
                             headers={"X-Naver-Client-Id": _key("NAVER_CLIENT_ID"),

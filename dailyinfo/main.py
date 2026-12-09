@@ -62,9 +62,14 @@ def run(post: bool) -> int:
 
     # 2) 청년정책
     try:
+        if not collectors.DRY and not os.environ.get("YOUTH_API_KEY"):
+            raise LookupError("YOUTH_API_KEY 없음")
         raw = collectors.fetch_youth()
         _save("youth_raw.json", raw)
         print(f"✓ 청년정책 {len(raw)}건 수집")
+    except LookupError:
+        print("  · 청년정책: 온통청년 키 승인 전이라 건너뜀")
+        raw = _load("youth_raw.json", [])
     except Exception as ex:
         errors.append(f"청년정책 수집 실패: {ex}")
         traceback.print_exc()
@@ -92,7 +97,7 @@ def run(post: bool) -> int:
                 hist = [h for h in hist if h["date"] != str(today)] + [dict(best, date=str(today))]
                 _save(f"prices/{it['id']}.json", hist)
             else:
-                print(f"  · {it['name']}: 조건에 맞는 상품 없음 (must/exclude 확인)")
+                print(f"  · {it['name']}: 가격 데이터 없음")
             if not collectors.DRY:
                 time.sleep(0.2)
         except Exception as ex:
