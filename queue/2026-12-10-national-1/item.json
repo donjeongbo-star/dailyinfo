@@ -159,7 +159,7 @@
   "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002035&bnefType=all&svcId=B41000200008",
   "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002035&bnefType=all&svcId=B41000200008"
  ],
- "status": "approved",
+ "status": "done",
  "published": {
   "naver": {
    "id": "manual",
@@ -172,7 +172,7 @@
  "attempts": {
   "blogger": 3,
   "threads": 3,
-  "instagram": 2
+  "instagram": 3
  },
  "schedule": {
   "blogger": "2026-12-10T09:30+09:00",

@@ -1,3 +1,17 @@
 {
- "posts": []
+ "posts": [
+  {
+   "account": "national",
+   "category": "지원금",
+   "title": "고효율 LED 지원 0.4kW 기준 (12월 18일 마감)",
+   "date": "2026-12-10",
+   "status": "published",
+   "source_id": "benefit:B41000200008",
+   "region": "전국",
+   "kind": "지원금",
+   "urls": {
+    "naver": "https://blog.naver.com"
+   }
+  }
+ ]
 }
