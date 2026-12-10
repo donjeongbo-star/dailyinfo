@@ -160,10 +160,19 @@
   "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002035&bnefType=all&svcId=B41000200008"
  ],
  "status": "approved",
- "published": {},
+ "published": {
+  "naver": {
+   "id": "manual",
+   "url": "https://blog.naver.com",
+   "manual": true,
+   "note": "📝 네이버 발행 시간입니다.\n1) 초안 열기: https://github.com/donjeongbo-star/dailyinfo/blob/main/queue/2026-12-10-national-1/naver.txt\n2) 전체 복사 → https://blog.naver.com 에 붙여넣기 → 발행\n※ 블로그용 글과 문장을 다르게 다시 쓴 버전이라 유사문서 걱정이 적습니다.",
+   "at": "2026-12-10T20:25+09:00"
+  }
+ },
  "attempts": {
   "blogger": 3,
-  "threads": 3
+  "threads": 3,
+  "instagram": 1
  },
  "schedule": {
   "blogger": "2026-12-10T09:30+09:00",
