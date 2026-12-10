@@ -12,6 +12,19 @@
    "urls": {
     "naver": "https://blog.naver.com"
    }
+  },
+  {
+   "account": "national",
+   "category": "지원금",
+   "title": "수산경영인회생자금 금리 1% 조건 (12월 10일 마감)",
+   "date": "2026-12-10",
+   "status": "published",
+   "source_id": "benefit:119200000044",
+   "region": "전국",
+   "kind": "지원금",
+   "urls": {
+    "naver": "https://blog.naver.com"
+   }
   }
  ]
 }
