@@ -161,7 +161,9 @@
  ],
  "status": "approved",
  "published": {},
- "attempts": {},
+ "attempts": {
+  "blogger": 1
+ },
  "schedule": {
   "blogger": "2026-12-10T09:30+09:00",
   "threads": "2026-12-10T12:20+09:00",
