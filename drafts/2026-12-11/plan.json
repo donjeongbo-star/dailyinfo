@@ -1,0 +1,221 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "고효율 냉동기 지원 신청 대상·방법 정리",
+   "keyword": "고효율 냉동기 지원",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:B41000200007",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/B41000200007.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 고효율 냉동기 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "운영 기관: 한국전력공사 수요관리실",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "목적: 한국전력공사(한전) 고객이 고효율 기기(고효율 냉동기) 교체 시 지원금 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "지원 대상: ○ 일반 냉동기를 효율기준 충족하는 원심식 또는 고효율 스크루 냉동기로 교체하는 고객\r\n - 한국에너지공단에 등록된 300USRT 이하 COP 5.96 이상, 301~2,000USRT COP 6.39 이상의 원심식 냉동기 또는 500USRT 이하 고효율 스크루 냉동기",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "지원 내용: 에너지 효율향상 및 온실가스 감축을 위해 고객이 고효율 기기 교체 시 지원금 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "신청 방법: 기타 온라인신청||방문신청||직접입력",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "신청 기한: 2026.01.19~2026.12.18",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "문의: 수요효율처/123",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007",
+     "as_of": "2026-12-10"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002034&bnefType=all&svcId=B41000200007"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "프리미엄 전동기 지원 신청 대상·방법 정리",
+   "keyword": "프리미엄 전동기 지원",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:B41000200004",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/B41000200004.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 프리미엄 전동기 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "운영 기관: 한국전력공사 수요관리실",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "목적: 한국전력공사(한전) 고객이 고효율 기기(프리미엄 전동기) 교체 시 지원금 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "지원 대상: ○ 고효율(IE2)이하 저압 3상유도전동기를 프리미엄전동기(IE3)로 교체하여 총 절감전력이 0.2kW이상인 고객 또는 ESCO 등 사업자\r\n - 한국에너지공단에 등록된 프리미엄등급 저압 3상 유도전동기\r\n\r\n○  전통시장 및 상점가 육성을 위한 특별법 의거 전통시장 내 점포를 운영하는 고객은 총 절감전력 합계 0.02kW 이상 시 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "지원 내용: 에너지 효율향상 및 온실가스 감축을 위해 고객이 고효율 기기 교체 시 지원금 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "신청 방법: 기타 온라인신청||방문신청||직접입력",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "신청 기한: 2026.01.19~2026.12.18",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "문의: 수요효율처/123",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004",
+     "as_of": "2026-12-10"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000947&bnefType=all&svcId=B41000200004"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "고효율 펌프 지원 신청 대상·방법 정리",
+   "keyword": "고효율 펌프 지원",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:B41000200021",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/B41000200021.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 고효율 펌프 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "운영 기관: 한국전력공사 수요관리실",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "목적: 한국전력공사(한전) 고객이 고효율기기(고효율 펌프) 교체 시 지원금 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "지원 대상: ○ 일반 펌프를 고효율 펌프로 교체하는 고객, 사업자 등\r\n - 각각의 동력 및 유량이 기존 펌프와 같거나 작은 경우 지원\r\n - (지원기기) 한국에너지공단에 등록된 고효율 펌프",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "지원 내용: 에너지 효율향상 및 온실가스 감축을 위해 고객이 고효율기기 교체 시 지원금 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "신청 방법: 기타 온라인신청||방문신청||직접입력",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "신청 기한: 2026.01.19~2026.12.18",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    },
+    {
+     "fact": "문의: 수요효율처/123",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021",
+     "as_of": "2026-12-10"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106515&bnefType=all&svcId=B41000200021"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
