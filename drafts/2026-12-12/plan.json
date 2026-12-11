@@ -1,0 +1,196 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "용인반도체클러스터 라온프라이빗 파크원 청약 일정·분양가 분석",
+   "keyword": "용인반도체클러스터 라온프라이빗 파크원 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000595",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000595.html",
+   "region": "경기",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 용인반도체클러스터 라온프라이빗 파크원 / 주소: 경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL / 총 564세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-04, 특별공급 2026-12-14, 1순위 2026-12-16, 접수 마감 2026-12-17, 당첨 발표 2026-12-23, 계약 2027-01-04 ~ 2027-01-06, 입주 예정 202908",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 059.9800A 80.58㎡ 4억 3,950만원(3.3㎡당 1,803만원); 059.9800B 80.77㎡ 4억 3,000만원(3.3㎡당 1,760만원); 084.9800 112.66㎡ 5억 6,130만원(3.3㎡당 1,647만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "규제: 분양가상한제 적용",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "분양가상한제 적용 단지: 주변 시세보다 분양가가 낮게 책정될 수 있지만, 전매제한·실거주 의무가 붙을 수 있어 공고문 확인이 필요해요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 14일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+     "as_of": "2026-12-12"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차) 청약 일정·분양가 분석",
+   "keyword": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차) 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000619",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000619.html",
+   "region": "경기",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차) / 주소: 경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원 / 총 5세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-03, 특별공급 , 1순위 2026-12-14, 접수 마감 2026-12-15, 당첨 발표 2026-12-21, 계약 2027-01-04 ~ 2027-01-06, 입주 예정 203009",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 059.9671A 82.46㎡ 4억 3,100만원(3.3㎡당 1,728만원); 059.9960B 83.08㎡ 4억 1,900만원(3.3㎡당 1,667만원); 069.9865A 95.63㎡ 4억 7,000만원(3.3㎡당 1,625만원); 084.9999A 115.79㎡ 5억 6,200만원(3.3㎡당 1,605만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "총 5세대 소규모 단지: 공급이 적어 경쟁이 몰릴 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+     "as_of": "2026-12-12"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "서초 롯데캐슬 아트팰리스 청약 일정·분양가 분석",
+   "keyword": "서초 롯데캐슬 아트팰리스 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000547",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000547.html",
+   "region": "서울",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 서초 롯데캐슬 아트팰리스 / 주소: 서울특별시 서초구 서초동 1448번지 / 총 146세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-03, 특별공급 2026-12-14, 1순위 2026-12-15, 접수 마감 2026-12-17, 당첨 발표 2026-12-23, 계약 2027-01-04 ~ 2027-01-06, 입주 예정 202702",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 035.3230 61.15㎡ 8억 8,350만원(3.3㎡당 4,776만원); 037.6645C 65.07㎡ 10억 480만원(3.3㎡당 5,105만원); 037.8344B 65.71㎡ 10억 1,970만원(3.3㎡당 5,130만원); 037.9190A 66.26㎡ 10억 1,820만원(3.3㎡당 5,080만원); 039.9628B 68.42㎡ 10억 9,260만원(3.3㎡당 5,279만원); 046.7159 80.21㎡ 11억 7,340만원(3.3㎡당 4,836만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "규제: 투기과열지구, 조정대상지역, 분양가상한제 적용",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "분양가상한제 적용 단지: 주변 시세보다 분양가가 낮게 책정될 수 있지만, 전매제한·실거주 의무가 붙을 수 있어 공고문 확인이 필요해요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "투기과열지구: 1순위 자격·재당첨 제한이 까다로운 지역이에요. 내 청약통장 순위를 먼저 확인하세요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+     "as_of": "2026-12-12"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 14일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+     "as_of": "2026-12-12"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
