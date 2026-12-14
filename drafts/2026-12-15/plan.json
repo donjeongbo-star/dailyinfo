@@ -1,0 +1,186 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "힐스테이트 울산역리버포레 청약 일정·분양가 분석",
+   "keyword": "힐스테이트 울산역리버포레 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000629",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000629.html",
+   "region": "울산",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 힐스테이트 울산역리버포레 / 주소: 울산광역시 울주군 삼남읍 신화리 1625번지 일원 / 총 436세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-11, 특별공급 2026-12-21, 1순위 2026-12-22, 접수 마감 2026-12-23, 당첨 발표 2026-12-30, 계약 2027-01-11 ~ 2027-01-13, 입주 예정 203004",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 084.4135B 113.84㎡ 7억 600만원(3.3㎡당 2,050만원); 084.3514A 113.88㎡ 7억 1,400만원(3.3㎡당 2,073만원); 084.5560C 114.2㎡ 7억 900만원(3.3㎡당 2,052만원); 084.2762D 116.63㎡ 7억 600만원(3.3㎡당 2,001만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 21일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+     "as_of": "2026-12-15"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "e편한세상 센텀 리버루체 청약 일정·분양가 분석",
+   "keyword": "e편한세상 센텀 리버루체 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000624",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000624.html",
+   "region": "부산",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: e편한세상 센텀 리버루체 / 주소: 부산광역시 해운대구 반여동 668-1번지 일원 / 총 259세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-11, 특별공급 2026-12-21, 1순위 2026-12-22, 접수 마감 2026-12-23, 당첨 발표 2026-12-30, 계약 2027-01-11 ~ 2027-01-13, 입주 예정 202907",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 047.9837 68.85㎡ 4억 9,930만원(3.3㎡당 2,397만원); 059.9899A 85.27㎡ 6억 5,570만원(3.3㎡당 2,542만원); 059.9716B 85.74㎡ 6억 4,610만원(3.3㎡당 2,491만원); 084.9761C 111.33㎡ 8억 5,610만원(3.3㎡당 2,542만원); 084.9804A 111.49㎡ 8억 5,830만원(3.3㎡당 2,545만원); 084.9732B 113.45㎡ 8억 9,020만원(3.3㎡당 2,594만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 21일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+     "as_of": "2026-12-15"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "대신 해모로 클래시움 청약 일정·분양가 분석",
+   "keyword": "대신 해모로 클래시움 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000609",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000609.html",
+   "region": "부산",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 대신 해모로 클래시움 / 주소: 부산광역시 서구 서대신동3가 662번지 일원 / 총 258세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-11, 특별공급 2026-12-21, 1순위 2026-12-22, 접수 마감 2026-12-23, 당첨 발표 2026-12-30, 계약 2027-01-11 ~ 2027-01-13, 입주 예정 202903",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 059.8200 84.15㎡ 5억 8,200만원(3.3㎡당 2,286만원); 073.8600 99.12㎡ 6억 6,800만원(3.3㎡당 2,228만원); 084.9400A 110.96㎡ 7억 6,200만원(3.3㎡당 2,270만원); 084.9200B 112.16㎡ 7억 7,400만원(3.3㎡당 2,281만원); 084.9600C 112.75㎡ 7억 7,400만원(3.3㎡당 2,269만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 21일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+     "as_of": "2026-12-15"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+     "as_of": "2026-12-15"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
