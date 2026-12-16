@@ -1,0 +1,221 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "청년일자리도약장려금 신청 대상·방법 정리",
+   "keyword": "청년일자리도약장려금",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:149200005016",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/149200005016.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 청년일자리도약장려금",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "운영 기관: 고용노동부 청년채용기반과",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "목적: 5인이상 기업에서 취업애로청년을 정규직 채용, 6개월이상 고용유지 시  지원금 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "지원 대상: ○ (기업) 사업참여 신청 직전 월부터 이전 1년간 평균 고용보험 피보험자수가 5인 이상인 우선지원대상기업 사업주\r\n  * 단, 지식서비스·문화콘텐츠·신재생에너지 산업, 청년창업기업, 미래유망기업, 지역주력산업, 고용위기지역 소재 기업, 특별고용지원업종 등은 1인 이상도 가능\r\n\r\n○ (취업애로청년) 채용일 기준 4개월 이상 실업상태인 만 15-34세 청년",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "선정 기준: ○ (기업) 사업참여 신청 직전 월부터 이전 1년간 평균 고용보험 피보험자수가 5인 이상인 우선지원대상기업 사업주\r\n  * 단, 지식서비스·문화콘텐츠·신재생에너지 산업, 청년창업기업, 미래유망기업, 지역주력산업, 고용위기지역 소재 기업, 특별고용지원업종 등은 1인 이상도 가능\r\n\r\n○ (취업애로청년) 채용일 기준 4개월 이상 실업상태인 만 15-34세 청년 등",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "지원 내용: 청년을 신규채용한 기업과 청년을 지원하여 청년일자리 창출 촉진\r\n- (수도권) \r\n  취업애로청년을 채용한 중소기업에 1년간 최대 720만원\r\n- (비수도권)\r\n ①청년을 채용한 중소·중견기업에 1년간 최대 720만원, ②해당 기업 취업 청년에게 \r\n   2년간 최대 720만원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "신청 방법: 기타 온라인신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "신청 기한: 20260101~20261231",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "문의: 고용노동부 고객상담센터/1350",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016",
+     "as_of": "2026-12-17"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809404&bnefType=all&svcId=149200005016"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "복지할인 고효율가전 구매비용 지원사업 신청 대상·방법 정리",
+   "keyword": "복지할인 고효율가전 구매비용 지원사업",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:B41000200041",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/B41000200041.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 복지할인 고효율가전 구매비용 지원사업",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "운영 기관: 한국전력공사 수요관리실",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "목적: 한전 전기요금 복지할인가구가 고효율 가전제품 구매 시 지원금 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "지원 대상: ○ 한전 전기요금 복지할인 대상자 본인 또는 가구원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "지원 내용: 한전 전기요금 복지할인가구가 고효율 가전제품 구매 시 지원금 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "신청 방법: 기타 온라인신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "신청 기한: 2026.02.09~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "문의: 고객센터/1551-1212",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041",
+     "as_of": "2026-12-17"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123525&bnefType=all&svcId=B41000200041"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "소상공인·자영업자 새출발기금 채무조정 프로그램 신청 대상·방법 정리",
+   "keyword": "소상공인·자영업자 새출발기금 채무조정 프로그램",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:B01000300013",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/B01000300013.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 소상공인·자영업자 새출발기금 채무조정 프로그램",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "운영 기관: 한국자산관리공사 새출발인수운영처",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "목적: 소상공인·자영업자 채무조정 프로그램  '새출발기금'",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "지원 대상: 새출발기금은 코로나 기간(2020.4월 ~ 2025.6월) 중 사업을 영위한(휴업 및 폐업 포함) 법인 소상공인과 자영업자가 보유한 협약 금융회사의 대출을 상환능력 회복 속도에 맞추어 조정",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "지원 내용: ㅇ 새출발기금 대상자 \r\n - 1. 2020.4월 ~ 2025.6월 중 사업을 영위한(휴업 및 폐업 포함) 2. 개인사업자 또는 법인 소상공인으로서 3.부실이 발생(3개월 이상 장기연체)했거나, 부실발생 우려가 있는 차주 \r\n * 부실차주(3개월 이상 대출 상환금을 연체한 차주) \r\n * 부실우려차주(근시일 내 장기연체에 빠질 위험이 큰 차주) \r\n \r\nㅇ 대상채무 \r\n - '새출발기금 협약'에 가입한 협약 금융회사가 보유한 대출(코로나19 피해와 무관한 일부 채권제외)을 대상으로 채무조정 지원(법인사업자의 경우, 대표자의 가계대출 제외) \r\n -  최대 15억원(담보 10억원 + 무담보 5억원) \r\n※ 고액재산가, 고의 연제자 등 프로그램 운영 취지와 맞지 않거나, 채무조정 불가한 대출(주택구입 등 자산형성 목적 대출, 전세 보증 등)은 제외\r\n\r\n ㅇ 지원내용 \r\n - 상환기간 조정 : 채무조정 약정 후 거치기간 최대 3년(신용대출 1년), 최장 20년 분할상환(신용대출 10년) \r\n - 원금조정 : 부실차주(신용·보증)에 대하여 보유재산을 반영해 원금조정(0~80%)\r\n  * 기초수급자 등 상환능력이 거의 없는 취약계층은 순부채의 최대 90%까지 조정\r\n - 금리조정 : 부실우려차주(신용·보증·담보) 또는 부실담보채권\r\n - 채무조정 신청 즉시(익일부터) 추심중단, 강제집행 중지 \r\n※ 부실차주는 채무조정 플랫폼(새출발기금.kr), 부실우려차주는 신용회복위원회를 통해 채무조정 절차 진행",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "신청 방법: 기타 온라인신청||방문신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "신청 기한: 2022.10.04~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    },
+    {
+     "fact": "문의: 새출발기금 고객지원센터/1660-1378",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-17"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
