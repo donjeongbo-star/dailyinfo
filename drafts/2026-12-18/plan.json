@@ -1,0 +1,186 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "더루나스535 청약 일정·분양가 분석",
+   "keyword": "더루나스535 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000447",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000447.html",
+   "region": "광주",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 더루나스535 / 주소: 전남광주통합특별시 북구 용두동 296-1 번지 일원 / 총 173세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-11, 특별공급 2026-12-21, 1순위 2026-12-22, 접수 마감 2026-12-23, 당첨 발표 2026-12-30, 계약 2027-01-11 ~ 2027-01-13, 입주 예정 202912",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 059.7790 84.38㎡ 5억 2,080만원(3.3㎡당 2,040만원); 074.9536 103.78㎡ 6억 4,570만원(3.3㎡당 2,057만원); 084.6824A 116.46㎡ 7억 2,310만원(3.3㎡당 2,053만원); 084.5556B 116.56㎡ 7억 2,030만원(3.3㎡당 2,043만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 21일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+     "as_of": "2026-12-18"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "영등 해모로 에클라임 청약 일정·분양가 분석",
+   "keyword": "영등 해모로 에클라임 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000634",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000634.html",
+   "region": "전북",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 영등 해모로 에클라임 / 주소: 전북특별자치도 익산시 영등동 530-1번지 / 총 393세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-16, 특별공급 2026-12-21, 1순위 2026-12-22, 접수 마감 2026-12-23, 당첨 발표 2026-12-30, 계약 2027-01-11 ~ 2027-01-13, 입주 예정 203003",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 045.9917 62.48㎡ 2억 5,400만원(3.3㎡당 1,344만원); 059.9620 80.93㎡ 3억 4,500만원(3.3㎡당 1,409만원); 075.9907 102.15㎡ 4억 4,400만원(3.3㎡당 1,437만원); 084.9935B 113.19㎡ 5억 1,000만원(3.3㎡당 1,489만원); 084.9530A 113.78㎡ 5억 700만원(3.3㎡당 1,473만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 21일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+     "as_of": "2026-12-18"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "대전도안 라온프라이빗 청약 일정·분양가 분석",
+   "keyword": "대전도안 라온프라이빗 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000623",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000623.html",
+   "region": "대전",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 대전도안 라온프라이빗 / 주소: 대전광역시 서구 도안동 1573 번지 일원 / 총 264세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-17, 특별공급 2026-12-28, 1순위 2026-12-29, 접수 마감 2026-12-30, 당첨 발표 2027-01-06, 계약 2027-01-18 ~ 2027-01-20, 입주 예정 202912",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 084.2492C 109.73㎡ 6억 9,440만원(3.3㎡당 2,092만원); 084.4602B 109.83㎡ 7억 60만원(3.3㎡당 2,109만원); 084.7671A 109.93㎡ 6억 9,980만원(3.3㎡당 2,104만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+     "as_of": "2026-12-18"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 28일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+     "as_of": "2026-12-18"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
