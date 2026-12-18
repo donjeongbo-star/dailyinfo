@@ -1,0 +1,221 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "소상공인·자영업자 새출발기금 채무조정 프로그램 신청 대상·방법 정리",
+   "keyword": "소상공인·자영업자 새출발기금 채무조정 프로그램",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:B01000300013",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/B01000300013.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 소상공인·자영업자 새출발기금 채무조정 프로그램",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "운영 기관: 한국자산관리공사 새출발인수운영처",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "목적: 소상공인·자영업자 채무조정 프로그램  '새출발기금'",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "지원 대상: 새출발기금은 코로나 기간(2020.4월 ~ 2025.6월) 중 사업을 영위한(휴업 및 폐업 포함) 법인 소상공인과 자영업자가 보유한 협약 금융회사의 대출을 상환능력 회복 속도에 맞추어 조정",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "지원 내용: ㅇ 새출발기금 대상자 \r\n - 1. 2020.4월 ~ 2025.6월 중 사업을 영위한(휴업 및 폐업 포함) 2. 개인사업자 또는 법인 소상공인으로서 3.부실이 발생(3개월 이상 장기연체)했거나, 부실발생 우려가 있는 차주 \r\n * 부실차주(3개월 이상 대출 상환금을 연체한 차주) \r\n * 부실우려차주(근시일 내 장기연체에 빠질 위험이 큰 차주) \r\n \r\nㅇ 대상채무 \r\n - '새출발기금 협약'에 가입한 협약 금융회사가 보유한 대출(코로나19 피해와 무관한 일부 채권제외)을 대상으로 채무조정 지원(법인사업자의 경우, 대표자의 가계대출 제외) \r\n -  최대 15억원(담보 10억원 + 무담보 5억원) \r\n※ 고액재산가, 고의 연제자 등 프로그램 운영 취지와 맞지 않거나, 채무조정 불가한 대출(주택구입 등 자산형성 목적 대출, 전세 보증 등)은 제외\r\n\r\n ㅇ 지원내용 \r\n - 상환기간 조정 : 채무조정 약정 후 거치기간 최대 3년(신용대출 1년), 최장 20년 분할상환(신용대출 10년) \r\n - 원금조정 : 부실차주(신용·보증)에 대하여 보유재산을 반영해 원금조정(0~80%)\r\n  * 기초수급자 등 상환능력이 거의 없는 취약계층은 순부채의 최대 90%까지 조정\r\n - 금리조정 : 부실우려차주(신용·보증·담보) 또는 부실담보채권\r\n - 채무조정 신청 즉시(익일부터) 추심중단, 강제집행 중지 \r\n※ 부실차주는 채무조정 플랫폼(새출발기금.kr), 부실우려차주는 신용회복위원회를 통해 채무조정 절차 진행",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "신청 방법: 기타 온라인신청||방문신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "신청 기한: 2022.10.04~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "문의: 새출발기금 고객지원센터/1660-1378",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013",
+     "as_of": "2026-12-19"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105847&bnefType=all&svcId=B01000300013"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "국유재산 사용부담 완화를 위한 사용료 경감 지원(2026.12.31 限) 신청 대상·방법 정리",
+   "keyword": "국유재산 사용부담 완화를 위한 사용료 경감 지원(2026.12.31 限)",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:B01000300010",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/B01000300010.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 국유재산 사용부담 완화를 위한 사용료 경감 지원(2026.12.31 限)",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "운영 기관: 한국자산관리공사 국유재산기획처",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "목적: ①소상공인 및 중소기업 대부료율 경감, ②대부료 납부기한 연장, ③대부료의 연체료 경감",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "지원 대상: ㅇ 국유재산을 경영에 사용하는 소상공인과 중소기업(유흥 및 사행 업종 제외)\r\n  - 소상공인 기본법 제 2조에 따른 소상공인\r\n  - 중소기업 기본법 제 2조에 따른 중소기업",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "지원 내용: <국유재산 사용 부담 완화제도(연장)>\r\n ㅇ 연장신청 및 인하기간 : 2026.12.31 까지\r\n ㅇ 지원대상 : 1. 소상공인 기본법에 따른 소상공인 / 2. 중소기업 기본법에 따른 중소기업(대기업, 지자체, 공공기관 제외)\r\n①소상공인 및 중소기업 대부료율 경감, ②대부료 납부기한 연장(대기업 등 제외), ③대부료의 연체료 경감(대기업 등 제외) 제도의 시행기간을 2026년 12월 31일까지 추가 연장",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "신청 방법: 방문신청||직접입력",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "신청 기한: 2025-01-01~2026-12-31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "문의: 한국자산관리공사 국유재산 콜센터/1899-0096",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010",
+     "as_of": "2026-12-19"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105811&bnefType=all&svcId=B01000300010"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "온라인 신청 시연 테스트(운영) 신청 대상·방법 정리",
+   "keyword": "온라인 신청 시연 테스트(운영)",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:174100000034",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/174100000034.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 온라인 신청 시연 테스트(운영)",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "운영 기관: 행정안전부 행정서비스통합추진단",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "목적: 내용요약",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "지원 대상: 「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "지원 내용: 신청 테스트 입니다.test \r\n{{7*7}}",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "신청 방법: 정부24온라인신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "신청 기한: 2026.10.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    },
+    {
+     "fact": "문의: 정부24/0000-0001",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-19"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
