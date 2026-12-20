@@ -1,0 +1,221 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "온라인 신청 시연 테스트(운영)1 신청 대상·방법 정리",
+   "keyword": "온라인 신청 시연 테스트(운영)1",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:174100000034",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/174100000034.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 온라인 신청 시연 테스트(운영)1",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "운영 기관: 행정안전부 행정서비스통합추진단",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "목적: 내용요약",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "지원 대상: 「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "지원 내용: 신청 테스트 입니다.test \r\n{{7*7}}",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "신청 방법: 정부24온라인신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "신청 기한: 2026.10.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "문의: 정부24/0000-0001",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-21"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "국가대표선수촌 개방 프로그램(견학) 제공 신청 대상·방법 정리",
+   "keyword": "국가대표선수촌 개방 프로그램(견학) 제공",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:B55101300001",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/B55101300001.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 국가대표선수촌 개방 프로그램(견학) 제공",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "운영 기관: 대한체육회 대한체육회",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "목적: 스포츠 관심도 제고 및 진로 탐색을 위한 대한체육회 국가대표선수촌 견학 서비스 제공",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "지원 대상: 전국민",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "지원 내용: 전국민에게 국가대표 훈련 시설 견학 및 훈련 참관 기회 제공",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "신청 방법: 기타 온라인신청||직접입력",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "신청 기한: 2026.01.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "문의: 선수촌운영부/043-531-0074",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001",
+     "as_of": "2026-12-21"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001084&bnefType=all&svcId=B55101300001"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "제주 아동건강체험활동비 지원 신청 대상·방법 정리",
+   "keyword": "제주 아동건강체험활동비 지원",
+   "intent": "정보",
+   "angle": "제주 주민이 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:650000001101",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/650000001101.html",
+   "region": "제주",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 아동건강체험활동비 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "운영 기관: 제주특별자치도 아동보육청소년과",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "목적: -  (지급금액) 아동 1인당 월 5만원\r\n-  (지급방식) 탐나는전에 매월 15일 충전",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "지원 대상: ○ 9세 이상(아동수당 중지 대상자) 12세 이하(초등학생) 중 중위소득 120% 이하 가구의 아동\r\n    - 타시도 전출·사망할 경우 해당 월까지 지원 → 대상자 확인 후 중지",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "지원 내용: ○ 아동건강체험활동비 지원\r\n -  (지급금액) 아동 1인당 월 5만원\r\n -  (지급방식) 탐나는전에 매월 충전\r\n - (지 급 일) 매월 15일(※토․일요일, 공휴일인 경우에는 그 전일에 지급)",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "신청 방법: 정부24온라인신청||방문신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "신청 기한: 2026.01.02~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    },
+    {
+     "fact": "문의: 제주특별자치도 아동보육청소년과/064-710-2374||제주시 주민복지과 아동지원팀/064-728-2685||서귀포시 여성가족과 아동지원팀/064-760-6444",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101",
+     "as_of": "2026-12-21"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127601&bnefType=all&svcId=650000001101"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
