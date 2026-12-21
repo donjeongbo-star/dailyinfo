@@ -1,0 +1,221 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "온라인 신청 시연 테스트(운영)1 신청 대상·방법 정리",
+   "keyword": "온라인 신청 시연 테스트(운영)1",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:174100000034",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/174100000034.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 온라인 신청 시연 테스트(운영)1",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "운영 기관: 행정안전부 행정서비스통합추진단",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "목적: 내용요약",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "지원 대상: 「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "지원 내용: 신청 테스트 입니다.test \r\n{{7*7}}",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "신청 방법: 정부24온라인신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "신청 기한: 2026.10.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "문의: 정부24/0000-0001",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-22"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "인천 고령운전자 운전면허 자진반납 지원 신청 대상·방법 정리",
+   "keyword": "인천 고령운전자 운전면허 자진반납 지원",
+   "intent": "정보",
+   "angle": "인천 주민이 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:628000000160",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/628000000160.html",
+   "region": "인천",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 고령운전자 운전면허 자진반납 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "운영 기관: 인천광역시 교통안전과",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "목적: 인천시 거주 만 65세 이상 운전면허증 자진반납자에게  지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "지원 대상: ○ 만65세 이상",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "지원 내용: ○ 운전면허증 자진반납 고령운전자(만 65세 이상)에게 최초 1회에 한해 10만원이 충전된 인천e음카드 제공\r\n      ※ 실제운전 증빙의 경우 추가 10만원 충전(총 20만원)",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "신청 방법: 방문신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "신청 기한: 2026.01.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "문의: 교통안전과/032-440-3862",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
+     "as_of": "2026-12-22"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "충남 보령시 다자녀가정·임신부 바우처카드 발급 신청 대상·방법 정리",
+   "keyword": "보령시 다자녀가정·임신부 바우처카드 발급",
+   "intent": "정보",
+   "angle": "충남 보령시 주민이 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:451000000143",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/451000000143.html",
+   "region": "충남",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 다자녀가정·임신부 바우처카드 발급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "운영 기관: 충청남도 보령시 인구전략실",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "목적: 다자녀가정 및 임신부에게 연 10만 원 상당 바우처카드 지원(다자녀가정의 경우 차등지원)",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "지원 대상: ○ 다자녀가정\r\n - 둘째 이상 자녀를 출산 또는 입양하여 양육하는 가정 중 막내가 만 18세 이하인 가정(부 또는 모 한명 이상 보령시에 주소를 두고 있어야 함)\r\n - 관내에 주소를 둔 만 18세 이하 자녀 1명당 연 10만원\r\n\r\n○ 임신부\r\n - 관내 주소이면서 산부인과 또는 보건소에 등록된 임신부(임신기간 중 1회 10만원)",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "지원 내용: ○ 연 10만 원 상당 바우처카드 지원(다자녀가정의 경우 차등지원)",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "신청 방법: 방문신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "신청 기한: 2026-04-01 ~ 2026-12-31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    },
+    {
+     "fact": "문의: 신산업전략과/041-930-2292",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143",
+     "as_of": "2026-12-22"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004758&bnefType=all&svcId=451000000143"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
