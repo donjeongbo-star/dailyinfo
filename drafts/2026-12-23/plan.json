@@ -1,0 +1,191 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "에르노 클래식 청주 청약 일정·분양가 분석",
+   "keyword": "에르노 클래식 청주 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000569",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000569.html",
+   "region": "충북",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 에르노 클래식 청주 / 주소: 충청북도 청주시 청원구 오창읍 양청리 801번지 일원 / 총 612세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-18, 특별공급 2026-12-28, 1순위 2026-12-30, 접수 마감 2026-12-31, 당첨 발표 2027-01-08, 계약 2027-01-19 ~ 2027-01-21, 입주 예정 203103",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 084.8100B 119.93㎡ 5억 4,835만원(3.3㎡당 1,512만원); 084.9700C 120.34㎡ 5억 5,571만원(3.3㎡당 1,527만원); 084.9800A 120.84㎡ 5억 6,079만원(3.3㎡당 1,534만원); 096.8700B 136.84㎡ 6억 5,992만원(3.3㎡당 1,594만원); 096.9000A 137.41㎡ 6억 6,267만원(3.3㎡당 1,594만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 28일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+     "as_of": "2026-12-23"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "장안 솔렌시아 아파트 청약 일정·분양가 분석",
+   "keyword": "장안 솔렌시아 아파트 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000613",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000613.html",
+   "region": "서울",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 장안 솔렌시아 아파트 / 주소: 서울특별시 동대문구 장안동 330.-6,10번지 / 총 39세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-21, 특별공급 2026-12-31, 1순위 2027-01-04, 접수 마감 2027-01-06, 당첨 발표 2027-01-12, 계약 2027-01-24 ~ 2027-01-26, 입주 예정 202701",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 054.0800 73.66㎡ 8억 700만원(3.3㎡당 3,622만원); 055.1600 76.35㎡ 7억 8,700만원(3.3㎡당 3,408만원); 058.5000C 79.22㎡ 8억 1,700만원(3.3㎡당 3,409만원); 058.9300A 79.73㎡ 8억 6,700만원(3.3㎡당 3,595만원); 058.8300B 79.73㎡ 8억 1,700만원(3.3㎡당 3,388만원); 059.1600C 80.12㎡ 8억 7,200만원(3.3㎡당 3,598만원); 059.6200B 82.47㎡ 8억 7,200만원(3.3㎡당 3,495만원); 059.6300A 82.5㎡ 7억 9,700만원(3.3㎡당 3,194만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "규제: 투기과열지구, 조정대상지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "투기과열지구: 1순위 자격·재당첨 제한이 까다로운 지역이에요. 내 청약통장 순위를 먼저 확인하세요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 31일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "총 39세대 소규모 단지: 공급이 적어 경쟁이 몰릴 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+     "as_of": "2026-12-23"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "영종에테르자이르네 청약 일정·분양가 분석",
+   "keyword": "영종에테르자이르네 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000628",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000628.html",
+   "region": "인천",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 영종에테르자이르네 / 주소: 인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL) / 총 438세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-18, 특별공급 2026-12-28, 1순위 2026-12-29, 접수 마감 2026-12-30, 당첨 발표 2027-01-07, 계약 2027-01-18 ~ 2027-01-20, 입주 예정 202909",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 084.9468B 109.17㎡ 5억 9,090만원(3.3㎡당 1,789만원); 084.7256A 109.18㎡ 5억 9,370만원(3.3㎡당 1,798만원); 084.7448C 110.19㎡ 5억 8,960만원(3.3㎡당 1,769만원); 084.8561D 110.68㎡ 5억 8,670만원(3.3㎡당 1,752만원); 107.9914A 138.51㎡ 7억 8,078만원(3.3㎡당 1,863만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "규제: 분양가상한제 적용",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "분양가상한제 적용 단지: 주변 시세보다 분양가가 낮게 책정될 수 있지만, 전매제한·실거주 의무가 붙을 수 있어 공고문 확인이 필요해요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-23"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 28일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-23"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
