@@ -1,0 +1,221 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "온라인 신청 시연 테스트(운영)1 신청 대상·방법 정리",
+   "keyword": "온라인 신청 시연 테스트(운영)1",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:174100000034",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/174100000034.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 온라인 신청 시연 테스트(운영)1",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "운영 기관: 행정안전부 행정서비스통합추진단",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "목적: 내용요약",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "지원 대상: 「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "지원 내용: 신청 테스트 입니다.test \r\n{{7*7}}",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "신청 방법: 정부24온라인신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "신청 기한: 2026.10.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "문의: 정부24/0000-0001",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-24"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "구미시 청년근로자 결혼장려금 지원 신청 대상·방법 정리",
+   "keyword": "구미시 구미시 청년근로자 결혼장려금 지원",
+   "intent": "정보",
+   "angle": "경북 구미시 주민이 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:508000000705",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/508000000705.html",
+   "region": "경북",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 구미시 청년근로자 결혼장려금 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "운영 기관: 경상북도 구미시 노동복지과",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "목적: 30~45세 근로자, 자영업자, 공무원, 단시간 아르바이트생 등 100만원 카드형 구미사랑",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "지원 대상: <아래 요건을 모두 만족하는 자>\r\n- 대상 : 구미시 거주하는 30~45세(부부 모두 45세 이하만 가능)\r\n- 2025. 1. 1. 이후 혼인신고를 한자\r\n- 혼인신고자 중 1명 이상이 신청일 6개월 전부터 지급시까지 계속하여 주민등록상 구미시 거주자\r\n* 부부 중 1명만 주민등록상 구미시 거주인 경우 50만원 지급\r\n- 혼인신고자가 신처일 전 6개월 간 48일 이상 근로 또는 90일 이상 개인사업을 유지한 자\r\n* 생애 최초 1회에 한하여 지급",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "지원 내용: 30~45세 근로자, 자영업자, 공무원, 단시간 아르바이트생 등 100만원 카드형 구미사랑 지급(충전)\r\n(1차 50만원, 2차 50만원)",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "신청 방법: 방문신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "신청 기한: 2026.01.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "문의: 구미시 노동복지과/054-480-6212",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
+     "as_of": "2026-12-24"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "구미시 근로취약계층 유급병가 지원 신청 대상·방법 정리",
+   "keyword": "구미시 구미시 근로취약계층 유급병가 지원",
+   "intent": "정보",
+   "angle": "경북 구미시 주민이 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:508000000690",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/508000000690.html",
+   "region": "경북",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 구미시 근로취약계층 유급병가 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "운영 기관: 경상북도 구미시 노동복지과",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "목적: 입원, 입원연계 외래진료, 공단 일반건강검진 시 생계비 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "지원 대상: ○ 관내 주소를 둔 건강보험 지역가입자인 근로소득자 및 자영업자 중 아래 요건을 모두 충족하는 자\r\n  - 건강보험 지역가입자인 근로소득자 및 자영업자(입원 등 발생 전 3개월 간 근로소득 24일 이상 또는 개인사업 45일 이상 유지)\r\n  - 입원 등 발생 1개월 전부터 심사완료일까지 주민등록상 구미시 거주자\r\n  - 신청인과 가구 소득의 합계가 2025년 기준 중위소득 100% 이하이면서 재산 합계가 2억 3천만원 이하",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "지원 내용: ○ 근로취약계층 생계비 지원\r\n- 입원, 입원연계 외래진료, 공단 일반건강검진 대상자\r\n- 2025년 최저시급 기준 1일 80,240원 최대 14일 1,123,360원 카드형 구미사랑상품권 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "신청 방법: 방문신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "신청 기한: 2026.1.1.~2026.12.31.",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    },
+    {
+     "fact": "문의: 구미시청 노동복지과/054-480-6212",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690",
+     "as_of": "2026-12-24"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
