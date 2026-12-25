@@ -1,0 +1,201 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "디에이치 반포124 청약 일정·분양가 분석",
+   "keyword": "디에이치 반포124 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000608",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000608.html",
+   "region": "서울",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 디에이치 반포124 / 주소: 서울특별시 서초구 반포동 810번지 일대 / 총 1,801세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-24, 특별공급 2027-01-04, 1순위 2027-01-05, 접수 마감 2027-01-07, 당첨 발표 2027-01-13, 계약 2027-01-30 ~ 2027-02-13, 입주 예정 202712",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 059.9900B 81.34㎡ 24억 5,780만원(3.3㎡당 9,989만원); 059.9800A 81.41㎡ 24억 4,760만원(3.3㎡당 9,939만원); 080.7200A 107.97㎡ 32억 1,360만원(3.3㎡당 9,839만원); 080.6200B 108.39㎡ 31억 9,330만원(3.3㎡당 9,739만원); 084.9800A 113.07㎡ 34억 6,790만원(3.3㎡당 10,139만원); 084.9600C 114.18㎡ 34억 5,020만원(3.3㎡당 9,989만원); 084.9900B 114.5㎡ 34억 7,710만원(3.3㎡당 10,039만원); 099.9800A 133.33㎡ 40억 900만원(3.3㎡당 9,940만원); 114.9200A 152.14㎡ 42억 9,870만원(3.3㎡당 9,340만원); 114.9800C 153.86㎡ 42억 3,110만원(3.3㎡당 9,091만원); 114.9700B 154.7㎡ 45억 3,460만원(3.3㎡당 9,690만원); 130.8900C 173.83㎡ 47억 2,820만원(3.3㎡당 8,992만원); 130.9600A 173.86㎡ 48억 780만원(3.3㎡당 9,142만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "규제: 투기과열지구, 조정대상지역, 분양가상한제 적용",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "분양가상한제 적용 단지: 주변 시세보다 분양가가 낮게 책정될 수 있지만, 전매제한·실거주 의무가 붙을 수 있어 공고문 확인이 필요해요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "투기과열지구: 1순위 자격·재당첨 제한이 까다로운 지역이에요. 내 청약통장 순위를 먼저 확인하세요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 01월 04일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "총 1,801세대 대단지: 공급 물량이 많아 상대적으로 기회가 넓은 편이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+     "as_of": "2026-12-26"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "영종에테르자이르네 청약 일정·분양가 분석",
+   "keyword": "영종에테르자이르네 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000628",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000628.html",
+   "region": "인천",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 영종에테르자이르네 / 주소: 인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL) / 총 438세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-18, 특별공급 2026-12-28, 1순위 2026-12-29, 접수 마감 2026-12-30, 당첨 발표 2027-01-07, 계약 2027-01-18 ~ 2027-01-20, 입주 예정 202909",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 084.9468B 109.17㎡ 5억 9,090만원(3.3㎡당 1,789만원); 084.7256A 109.18㎡ 5억 9,370만원(3.3㎡당 1,798만원); 084.7448C 110.19㎡ 5억 8,960만원(3.3㎡당 1,769만원); 084.8561D 110.68㎡ 5억 8,670만원(3.3㎡당 1,752만원); 107.9914A 138.51㎡ 7억 8,078만원(3.3㎡당 1,863만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "규제: 분양가상한제 적용",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "분양가상한제 적용 단지: 주변 시세보다 분양가가 낮게 책정될 수 있지만, 전매제한·실거주 의무가 붙을 수 있어 공고문 확인이 필요해요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 28일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+     "as_of": "2026-12-26"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "괴정역 푸르지오 더 센트럴 청약 일정·분양가 분석",
+   "keyword": "괴정역 푸르지오 더 센트럴 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000620",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000620.html",
+   "region": "부산",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 괴정역 푸르지오 더 센트럴 / 주소: 부산광역시 사하구 괴정동 530-13번지 일원 / 총 228세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-18, 특별공급 2026-12-28, 1순위 2026-12-29, 접수 마감 2026-12-30, 당첨 발표 2027-01-07, 계약 2027-01-18 ~ 2027-01-20, 입주 예정 203002",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 059.8566A 81.47㎡ 5억 6,300만원(3.3㎡당 2,285만원); 059.9787B 81.69㎡ 5억 5,300만원(3.3㎡당 2,238만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 28일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-26"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-26"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
