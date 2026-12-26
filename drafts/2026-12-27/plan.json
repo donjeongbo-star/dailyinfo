@@ -1,0 +1,211 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "온라인 신청 시연 테스트(운영)1 신청 대상·방법 정리",
+   "keyword": "온라인 신청 시연 테스트(운영)1",
+   "intent": "정보",
+   "angle": "누가 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:174100000034",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/174100000034.html",
+   "region": "전국",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 온라인 신청 시연 테스트(운영)1",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "운영 기관: 행정안전부 행정서비스통합추진단",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "목적: 내용요약",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "지원 대상: 「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외\r\n\t「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용검사일로부터 15년이 경과한 시설물.(하자담보책임 기간이 경과한 시설물)\r\n   - 공고일부터 5년 이내에 보조금을 지원받은 공동주택은 대상에서 제외",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "지원 내용: 신청 테스트 입니다.test \r\n{{7*7}}",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "신청 방법: 정부24온라인신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "신청 기한: 2026.10.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "문의: 정부24/0000-0001",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+     "as_of": "2026-12-27"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "지원금",
+  "topic": {
+   "title": "부산시 전세피해임차인 주거안정지원금 지원 신청 대상·방법 정리",
+   "keyword": "부산 부산시 전세피해임차인 주거안정지원금 지원",
+   "intent": "정보",
+   "angle": "부산 주민이 받을 수 있는지 조건별로 정리",
+   "source": "data",
+   "source_id": "benefit:626000000617",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/626000000617.html",
+   "region": "부산",
+   "kind": "지원금"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "서비스명: 부산시 전세피해임차인 주거안정지원금 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "운영 기관: 부산광역시 주택정책과",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "목적: 주거안정지원금(155만원) 지원",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "지원 대상: ○ 신청일 현재, 부산광역시에 주민등록이 되어있는 자\r\n○ 임대차계약을 체결한 전세사기 피해주택이 부산광역시 내 소재할 것\r\n○ 전세사기피해 결정자, 본 사업 신청자가 모두 동일인일 것\r\n○ '23~'27.5월 까지 특별법에 따라 전세사기피해자 결정신청을 완료하고, 전세사기피해자(등)으로 결정된 자\r\n※특별법:「전세사기피해자 지원 및 주거안정에 관한 특별법」",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "선정 기준: None",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "지원 내용: □ 특별법에 따라 '전세사기피해자(등)'으로 결정된 자에게 주거안정지원금 지원(155만원, 생애 1회)\r\n  ※특별법:「전세사기피해자 지원 및 주거안정에 관한 특별법」",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "신청 방법: 정부24온라인신청||방문신청",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "신청 기한: 2026.01.01~2026.12.31",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "문의: 부산광역시 전세피해지원센터/051-888-5101||부산광역시 전세피해지원센터/051-888-4251||부산광역시 전세피해지원센터/051-888-4252||부산광역시 전세피해지원센터/051-888-4258||부산광역시 전세피해지원센터/051-888-4255||부산광역시 전세피해지원센터/051-888-4256||부산광역시 전세피해지원센터/051-888-5103",
+     "source": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
+     "as_of": "2026-12-27"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "정부24 상세 안내",
+     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "괴정역 푸르지오 더 센트럴 청약 일정·분양가 분석",
+   "keyword": "괴정역 푸르지오 더 센트럴 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000620",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000620.html",
+   "region": "부산",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 괴정역 푸르지오 더 센트럴 / 주소: 부산광역시 사하구 괴정동 530-13번지 일원 / 총 228세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-18, 특별공급 2026-12-28, 1순위 2026-12-29, 접수 마감 2026-12-30, 당첨 발표 2027-01-07, 계약 2027-01-18 ~ 2027-01-20, 입주 예정 203002",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 059.8566A 81.47㎡ 5억 6,300만원(3.3㎡당 2,285만원); 059.9787B 81.69㎡ 5억 5,300만원(3.3㎡당 2,238만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 12월 28일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-27"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+     "as_of": "2026-12-27"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
