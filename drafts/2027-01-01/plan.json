@@ -1,0 +1,191 @@
+[
+ {
+  "k": 1,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "진위역 서희스타힐스 더 파크뷰(조합원 취소분) 청약 일정·분양가 분석",
+   "keyword": "진위역 서희스타힐스 더 파크뷰(조합원 취소분) 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000636",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000636.html",
+   "region": "경기",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 진위역 서희스타힐스 더 파크뷰(조합원 취소분) / 주소: 경기도 평택시 진위면 갈곶리 239-60번지 일원 / 총 52세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-28, 특별공급 2027-01-07, 1순위 2027-01-08, 접수 마감 2027-01-11, 당첨 발표 2027-01-18, 계약 2027-02-04 ~ 2027-02-06, 입주 예정 202702",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 059.7718B 79.14㎡ 4억 9,300만원(3.3㎡당 2,059만원); 059.7537A 79.3㎡ 4억 9,400만원(3.3㎡당 2,059만원); 071.7007B 93.85㎡ 5억 8,500만원(3.3㎡당 2,061만원); 071.7849A 94.14㎡ 5억 3,100만원(3.3㎡당 1,865만원); 071.8200C 94.15㎡ 5억 8,600만원(3.3㎡당 2,058만원); 071.4998D 94.65㎡ 5억 7,800만원(3.3㎡당 2,019만원); 084.7233B 110.27㎡ 6억 6,000만원(3.3㎡당 1,979만원); 084.8277A 110.37㎡ 6억 4,100만원(3.3㎡당 1,920만원); 084.7927C 111.2㎡ 6억 2,700만원(3.3㎡당 1,864만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "규제: 비규제지역",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 01월 07일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "총 52세대 소규모 단지: 공급이 적어 경쟁이 몰릴 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "59㎡(전용) 소형 타입 포함: 1~2인 가구·신혼부부 수요가 많은 타입이에요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+     "as_of": "2027-01-01"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 2,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약) 청약 일정·분양가 분석",
+   "keyword": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약) 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026820016",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026820016.html",
+   "region": "경기",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 안산신길2 A-1블록 신혼희망타운(공공분양)(본청약) / 주소: 경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-1블록 / 총 357세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-30, 특별공급 , 1순위 2027-01-11, 접수 마감 2027-01-19, 당첨 발표 2027-01-29, 계약 2027-05-19 ~ 2027-05-21, 입주 예정 203004",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 055.0000B 82.42㎡ 4억 5,906만원(3.3㎡당 1,841만원); 055.0000A 82.67㎡ 4억 5,914만원(3.3㎡당 1,836만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "규제: 분양가상한제 적용",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "분양가상한제 적용 단지: 주변 시세보다 분양가가 낮게 책정될 수 있지만, 전매제한·실거주 의무가 붙을 수 있어 공고문 확인이 필요해요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "비규제지역: 통장 가입기간 등 1순위 요건이 상대적으로 덜 까다로워요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+     "as_of": "2027-01-01"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ },
+ {
+  "k": 3,
+  "account": "national",
+  "category": "청약",
+  "topic": {
+   "title": "구리갈매역세권 S-1블록 우미 린 더 시그니처 청약 일정·분양가 분석",
+   "keyword": "구리갈매역세권 S-1블록 우미 린 더 시그니처 분양가",
+   "intent": "정보",
+   "angle": "일정·분양가·규제를 한 번에, 누가 노려볼 만한지",
+   "source": "data",
+   "source_id": "cheongyak:2026000647",
+   "page": "https://donjeongbo-star.github.io/dailyinfo/cheongyak/2026000647.html",
+   "region": "경기",
+   "kind": "청약"
+  },
+  "research": {
+   "facts": [
+    {
+     "fact": "단지: 구리갈매역세권 S-1블록 우미 린 더 시그니처 / 주소: 경기도 구리시 구리갈매역세권 공공주택지구 S1BL / 총 734세대",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "일정: 모집공고 2026-12-30, 특별공급 2027-01-11, 1순위 2027-01-12, 접수 마감 2027-01-13, 당첨 발표 2027-01-19, 계약 2027-02-01 ~ 2027-02-04, 입주 예정 202911",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "주택형별 최고 분양가: 084.9902A 109.41㎡ 8억 400만원(3.3㎡당 2,429만원); 084.9940B 110.6㎡ 8억 400만원(3.3㎡당 2,403만원); 084.9949C 111.4㎡ 7억 9,500만원(3.3㎡당 2,359만원); 101.9912A 131.57㎡ 9억 500만원(3.3㎡당 2,274만원); 101.9930B 131.76㎡ 8억 9,500만원(3.3㎡당 2,246만원); 111.8262B 143.56㎡ 9억 1,300만원(3.3㎡당 2,102만원)",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "규제: 투기과열지구, 조정대상지역, 분양가상한제 적용",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "분양가상한제 적용 단지: 주변 시세보다 분양가가 낮게 책정될 수 있지만, 전매제한·실거주 의무가 붙을 수 있어 공고문 확인이 필요해요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "투기과열지구: 1순위 자격·재당첨 제한이 까다로운 지역이에요. 내 청약통장 순위를 먼저 확인하세요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+     "as_of": "2027-01-01"
+    },
+    {
+     "fact": "특별공급(신혼부부·생애최초·다자녀 등) 접수일: 01월 11일. 해당되면 일반공급보다 당첨 확률이 높을 수 있어요.",
+     "source": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+     "as_of": "2027-01-01"
+    }
+   ],
+   "official_links": [
+    {
+     "name": "청약홈 공고문",
+     "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647"
+    }
+   ],
+   "outdated_warnings": [],
+   "competitor_gaps": []
+  }
+ }
+]
