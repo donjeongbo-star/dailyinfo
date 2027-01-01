@@ -1,0 +1,206 @@
+{
+ "id": "2027-01-02-national-2",
+ "account": "national",
+ "date": "2027-01-02",
+ "category": "지원금",
+ "topic": {
+  "title": "국민취업지원제도 신청 대상·방법 정리",
+  "keyword": "국민취업지원제도",
+  "intent": "정보",
+  "angle": "누가 받을 수 있는지 조건별로 정리",
+  "source": "data",
+  "source_id": "benefit:149200005007",
+  "page": "https://donjeongbo-star.github.io/dailyinfo/benefit/149200005007.html",
+  "region": "전국",
+  "kind": "지원금"
+ },
+ "title": "국민취업지원제도 대상 조건 (월 60~100만 원·6개월)",
+ "keywords": [
+  "국민취업지원제도",
+  "국민취업지원제도 조건",
+  "구직촉진수당",
+  "국민취업지원제도 1유형",
+  "국민취업지원제도 2유형",
+  "청년 구직지원",
+  "국민취업지원제도 선발형",
+  "실업자 지원금",
+  "고용노동부 취업지원"
+ ],
+ "meta_description": "국민취업지원제도는 15~69세 구직자 대상. I유형은 중위소득 60% 이하·재산 4억 원 이하·최근 2년 100일 취업경험이면 구직촉진수당 월 60~100만 원 6개월. 청년은 II유형 소득 무관, 상시 신청.",
+ "blog_html_final": "<p>(2027년 1월 2일 업데이트)</p><p>구직 기간이 길어져 생활비가 걱정되신다면, 국민취업지원제도 조건부터 맞춰 보세요. <strong>15~69세 구직자</strong>라면 소득·재산·취업경험에 따라 I유형 또는 II유형으로 참여할 수 있고, I유형은 구직활동을 하면 <strong>구직촉진수당 월 60~100만 원을 6개월</strong> 받을 수 있어요. 신청은 <strong>상시</strong>라 마감 걱정 없이 지금 바로 할 수 있거든요.</p><figure style=\"margin:20px 0;text-align:center\"><img src=\"https://donjeongbo-star.github.io/dailyinfo/review/img/2027-01-02-national-2_blogimg_01.jpg\" alt=\"국민취업지원제도 I유형·II유형 소득·재산·취업경험 조건 비교 표\" style=\"max-width:100%;width:480px;border-radius:12px\" loading=\"lazy\"></figure><h2>결론부터</h2><ul><li>대상: <strong>15세~69세 구직자</strong>, 고용노동부 국민취업지원기획팀이 운영해요.</li><li>I유형 요건심사형: 중위소득 <strong>60% 이하</strong>, 재산 <strong>4억 원 이하</strong>(15~34세 청년은 5억 원 이하), 최근 2년 안에 <strong>100일 또는 800시간 이상</strong> 취업경험.</li><li>I유형 선발형: 취업경험 요건이 안 되는 분. 15~34세 청년은 중위소득 <strong>120% 이하</strong>, 재산 5억 원 이하.</li><li>II유형: I유형이 아니면서 가구단위 중위소득 <strong>100% 이하</strong>(청년은 소득 무관).</li><li>신청: <strong>상시</strong>, 온라인 또는 방문. 문의는 고용노동부 고객상담센터 <strong>1350</strong>.</li></ul><p>그럼 가장 많이 묻는 '나는 몇 유형이냐'부터 정리해 볼게요.</p><h2>나는 I유형인가요, II유형인가요?</h2><p>소득·재산이 낮고 최근 2년 안에 100일(또는 800시간) 이상 일한 적이 있으면 I유형 요건심사형, 그 외 소득 기준에 맞으면 선발형이나 II유형이에요.</p><table><thead><tr><th>구분</th><th>소득</th><th>재산</th><th>취업경험</th></tr></thead><tbody><tr><td>I유형 요건심사형</td><td>중위소득 60% 이하</td><td>4억 원 이하 (청년 5억 원 이하)</td><td>최근 2년 내 100일 또는 800시간 이상</td></tr><tr><td>I유형 선발형</td><td>청년은 중위소득 120% 이하 (그 외는 1350에서 확인)</td><td>청년은 5억 원 이하 (그 외는 1350에서 확인)</td><td>요건 미충족자, 청년은 선발 시 고려</td></tr><tr><td>II유형</td><td>가구단위 중위소득 100% 이하 (청년은 소득 무관)</td><td>—</td><td>—</td></tr></tbody></table><figure style=\"margin:20px 0;text-align:center\"><img src=\"https://donjeongbo-star.github.io/dailyinfo/review/img/2027-01-02-national-2_blogimg_03.jpg\" alt=\"국민취업지원제도 I유형·II유형 소득·재산·취업경험 조건 비교 표\" style=\"max-width:100%;width:480px;border-radius:12px\" loading=\"lazy\"></figure><p>여기서 '청년'은 공고 원문 기준 <strong>15~34세</strong>예요. 중위소득이 원으로 얼마인지는 가구원 수에 따라 달라지니, 정확한 금액은 고용노동부 1350이나 신청 단계에서 확인해 두세요.</p><h2>얼마를, 어떤 지원을 받나요?</h2><p>I유형은 구직활동을 이행하면 구직촉진수당을 월 60~100만 원씩 6개월 동안 받고, II유형은 취업활동계획 수립 참여수당 같은 취업활동비용을 받아요.</p><ul><li><strong>취업지원(I·II유형 공통)</strong>: 심층상담 후 직업훈련, 일경험, 복지 프로그램 연계</li><li><strong>소득지원(I유형)</strong>: 구직촉진수당 월 60~100만 원, 6개월</li><li><strong>취업활동비용(II유형)</strong>: 취업활동계획 수립 참여수당 등</li></ul><p>구직촉진수당은 '구직활동 이행 시' 지급이라, 약속한 활동을 안 하면 받지 못할 수 있다는 점을 꼭 기억해 두세요.</p><h2>소득이 높으면 아예 못 하나요?</h2><p>아니에요. 15~34세 청년은 II유형에서 소득과 관계없이 참여할 수 있고, I유형 선발형도 중위소득 120% 이하까지 열려 있어요.</p><p>'국민취업지원제도는 저소득층만 된다'고 알고 그냥 넘기는 청년이 많더라고요. 다만 소득 기준을 넘는 청년은 II유형이라 구직촉진수당(I유형 소득지원) 대신 취업지원과 취업활동비용 중심이라는 점은 구분해서 보세요.</p><figure style=\"margin:20px 0;text-align:center\"><img src=\"https://donjeongbo-star.github.io/dailyinfo/review/img/2027-01-02-national-2_blogimg_05.jpg\" alt=\"국민취업지원제도 I유형·II유형 소득·재산·취업경험 조건 비교 표\" style=\"max-width:100%;width:480px;border-radius:12px\" loading=\"lazy\"></figure><p>이제 실제 상황에 대입해 볼게요.</p><h2>내 상황이라면 어떻게 되나요?</h2><p>나이, 최근 2년 취업경험, 가구 소득 세 가지만 알면 대략 유형이 나와요.</p><table><thead><tr><th>이런 분이라면</th><th>예상 유형</th><th>받을 수 있는 것</th><th>주의할 점</th></tr></thead><tbody><tr><td>일한 적 없는 20대 취준생, 가구 중위소득 100%</td><td>I유형 선발형 검토</td><td>선발되면 구직촉진수당</td><td>선발형은 심사 후 결정</td></tr><tr><td>실직한 40대, 최근 2년 내 6개월 근무, 중위소득 50%</td><td>I유형 요건심사형</td><td>구직촉진수당 월 60~100만 원</td><td>재산 4억 원 이하인지 확인</td></tr><tr><td>50대 구직자, 가구 중위소득 90%</td><td>II유형</td><td>취업지원 + 취업활동비용</td><td>I유형 소득지원은 해당 없음</td></tr><tr><td>30대 청년, 가구 소득이 높은 편</td><td>II유형(청년 소득 무관)</td><td>취업지원 + 취업활동비용</td><td>청년 기준 15~34세</td></tr><tr><td>70세 구직자</td><td>대상 아님</td><td>—</td><td>대상 연령 15~69세</td></tr></tbody></table><p>예를 들어 <strong>지난 2년 안에 계약직으로 5개월(약 150일) 일한 45세 구직자</strong>가 있다고 해 볼게요. 취업경험 100일 이상을 채웠으니, 중위소득 60% 이하·재산 4억 원 이하라면 I유형 요건심사형이에요. 구직활동을 이행하면 구직촉진수당을 월 60~100만 원, 6개월 동안 받을 수 있어요.</p><p>반대로 <strong>일해 본 경험이 없는 26세</strong>라면 요건심사형은 어렵지만, 중위소득 120% 이하·재산 5억 원 이하라면 선발형으로 도전할 수 있어요.</p><figure style=\"margin:20px 0;text-align:center\"><img src=\"https://donjeongbo-star.github.io/dailyinfo/review/img/2027-01-02-national-2_blogimg_06.jpg\" alt=\"국민취업지원제도 I유형·II유형 소득·재산·취업경험 조건 비교 표\" style=\"max-width:100%;width:480px;border-radius:12px\" loading=\"lazy\"></figure><h2>어디서, 언제 신청하나요?</h2><p>신청은 마감 없이 상시로 받고, 온라인신청과 방문신청 둘 다 돼요.</p><ol><li>내 나이·최근 2년 취업경험·가구 소득·재산을 먼저 정리해요.</li><li>온라인 또는 방문으로 신청해요.</li><li>헷갈리면 고용노동부 고객상담센터 <strong>1350</strong>에 유형부터 물어보세요.</li></ol><p>상시신청이라 정해진 마감은 없어요. 내 유형이 헷갈리면 신청 전에 1350으로 먼저 물어보는 게 편해요. 📌</p><h2>자주 묻는 질문</h2><h3>Q. 아르바이트 경력도 취업경험에 들어가나요?</h3><p>A. 요건은 '최근 2년 이내 100일 또는 800시간 이상 취업경험'이에요. 인정 범위는 신청 단계에서 확인이 필요하니 1350에 먼저 물어보세요.</p><h3>Q. 청년은 몇 살까지인가요?</h3><p>A. 지원 대상 원문에서 청년 기준은 15~34세로 적혀 있어요. 전체 대상 연령은 15~69세예요.</p><h3>Q. 구직촉진수당은 그냥 주나요?</h3><p>A. 아니에요. I유형 참여자가 구직활동을 이행할 때 지급돼요. 기간은 6개월이에요.</p><h3>Q. 신청 마감이 있나요?</h3><p>A. 상시신청이라 정해진 마감은 없어요. 온라인이나 방문으로 신청할 수 있어요.</p><h2>신청 전 체크리스트</h2><p>신청 전에 아래 네 가지만 확인해 보세요. ✅</p><figure style=\"margin:20px 0;text-align:center\"><img src=\"https://donjeongbo-star.github.io/dailyinfo/review/img/2027-01-02-national-2_blogimg_08.jpg\" alt=\"국민취업지원제도 I유형·II유형 소득·재산·취업경험 조건 비교 표\" style=\"max-width:100%;width:480px;border-radius:12px\" loading=\"lazy\"></figure><ul><li>나이가 15~69세다 (청년 특례는 15~34세)</li><li>최근 2년 취업경험이 100일 또는 800시간 이상인지 셌다</li><li>가구 중위소득 구간(60%·100%·120%)과 재산(4억·5억 원)을 확인했다</li><li>구직활동을 6개월 동안 이어갈 계획을 세웠다</li></ul><p>주변에 구직 중인 가족이나 친구가 있다면 이 글을 공유해 주세요. 유형만 알아도 어디서부터 시작할지 훨씬 분명해지거든요.</p><p>기준일: 2027년 1월 2일 · 출처: 고용노동부 국민취업지원기획팀, 정부24(보조금24) 서비스 안내</p>",
+ "threads": [
+  "구직 중인데 소득 좀 있다고 국민취업지원제도 포기하셨다면, 청년은 다시 보세요\n이거 은근 많이 헷갈리는데, 15~34세 청년은 II유형이 소득 무관이거든요\nI유형은 수당까지 있는데 조건이 따로 있어요",
+  "✔ 대상: 15~69세 구직자\n✔ I유형 요건심사형: 중위소득 60% 이하·재산 4억(청년 5억) 이하·최근 2년 100일/800시간 취업경험\n✔ I유형 선발형: 취업경험 부족한 분, 청년은 중위소득 120% 이하\n✔ I유형 구직촉진수당 월 60~100만 원, 6개월\n흔한 오해: 수당은 그냥 준다? 구직활동을 이행해야 지급돼요",
+  "신청은 상시, 온라인이나 방문으로 돼요. 문의 1350 → {LINK}\n나이랑 최근 2년 일한 기간 남겨주시면 몇 유형에 가까운지 같이 볼게요."
+ ],
+ "threads_topic": "청년정책",
+ "instagram": {
+  "caption": "구직촉진수당 월 60~100만 원, 6개월. 나는 몇 유형일까?\n\n✔ 15~69세 구직자 대상, 상시 신청\n✔ I유형: 중위소득 60% 이하 + 최근 2년 100일 취업경험(선발형은 별도)\n✔ 15~34세 청년은 II유형 소득 무관\n\n수당은 구직활동을 이행해야 지급돼요.\n\n저장해두고 취업 준비 중인 친구·가족에게 공유해 주세요.\n자세한 내용은 프로필 링크",
+  "hashtags": [
+   "국민취업지원제도",
+   "구직촉진수당",
+   "청년지원금",
+   "취업준비",
+   "취준생",
+   "구직자지원",
+   "고용노동부",
+   "실업급여",
+   "정부지원금",
+   "청년정책",
+   "직업훈련",
+   "지원금정보"
+  ],
+  "slides": [
+   {
+    "type": "cover",
+    "title": "구직 중이라면 **몇 유형**?",
+    "sub": "국민취업지원제도, 조건부터 맞춰 봐요"
+   },
+   {
+    "type": "hook",
+    "title": "이 중 해당하면 대상일 수 있어요",
+    "items": [
+     "15~69세 구직자다",
+     "최근 2년 안에 100일 이상 일했다",
+     "15~34세 청년이다"
+    ]
+   },
+   {
+    "type": "table",
+    "title": "유형별 핵심 조건",
+    "rows": [
+     [
+      "I유형 요건심사형",
+      "중위소득 60%·재산 4억 이하·취업경험 100일"
+     ],
+     [
+      "I유형 선발형",
+      "취업경험 부족, 청년 중위소득 120% 이하"
+     ],
+     [
+      "II유형",
+      "가구 중위소득 100% 이하"
+     ],
+     [
+      "청년 II유형",
+      "소득 무관"
+     ]
+    ],
+    "note": "청년은 15~34세, 재산 5억 원 이하 기준"
+   },
+   {
+    "type": "point",
+    "title": "I유형은 수당이 있어요",
+    "body": "구직활동을 이행하면\n구직촉진수당 **월 60~100만 원**\n6개월 동안 지원"
+   },
+   {
+    "type": "warning",
+    "title": "청년은 소득 높으면 끝?",
+    "body": "15~34세 청년은 **II유형 소득 무관**\n취업지원과 취업활동비용을 받을 수 있어요"
+   },
+   {
+    "type": "number",
+    "label": "최근 2년 150일 일한 45세라면",
+    "big": "요건심사형",
+    "body": "100일 요건 충족, 소득·재산 기준만 맞으면 돼요"
+   },
+   {
+    "type": "point",
+    "title": "일한 적이 없다면?",
+    "body": "요건심사형은 어렵지만\n**선발형**으로 도전 가능\n청년은 취업경험을 선발 때 고려해요"
+   },
+   {
+    "type": "check",
+    "title": "신청 전 체크리스트",
+    "items": [
+     "나이 15~69세",
+     "최근 2년 취업경험 계산",
+     "가구 소득·재산 확인",
+     "6개월 구직활동 계획"
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "저장하고 **취준생 친구 단톡방**에 보내기",
+    "body": "문의: 고용노동부 고객상담센터 1350\n매일 지원금 소식은 오늘의 돈정보"
+   }
+  ]
+ },
+ "products": [],
+ "review": {
+  "scores": {
+   "accuracy": 80,
+   "compliance": 90,
+   "usefulness": 78,
+   "seo": 85,
+   "readability": 83
+  },
+  "score": 84,
+  "risks": [
+   "단순 계산하면 I유형 구직촉진수당은 6개월 동안 360만~600만 원 범위예요.",
+   "요건심사형과 같은 기준 (청년은 중위소득 120% 이하)",
+   "상시신청이라 급하게 서두를 필요는 없지만, 구직 기간이 길어지기 전에 시작하는 편이 지원을 더 활용하기 좋아요.",
+   "소득 기준을 넘는 청년은 II유형이라 구직촉진수당(I유형 소득지원) 대신 취업지원과 취업활동비용 중심이라는 점은 구분해서 보세요."
+  ],
+  "feedback": "accuracy 80: 연령·중위소득 60/100/120%·재산 4억/5억·100일/800시간·월 60~100만 원·6개월·1350은 리서치와 일치. 감점 근거: (1) '360만~600만 원'은 리서치에 없는 파생 숫자다. 월 금액이 60~100만 원 '범위'일 뿐 한 사람이 매달 같은 금액을 받는다는 근거가 없어 총액 단정은 오해 소지가 있다(-10 수준). (2) 비청년 선발형의 소득·재산을 '요건심사형과 같은 기준'이라 적었는데, 원문은 '요건심사형 중 취업경험 요건을 충족하지 못한 분'이라 해석 추정이다. '원문상 취업경험 요건만 빠진 것으로 읽힌다, 1350에서 확인' 식으로 완화해야 90점. (3) '구직 기간이 길어지기 전에 시작하는 편이 지원을 더 활용하기 좋다'는 근거 없는 단정이다. usefulness 78: 유형 판별 표와 상황별 표는 좋고, '청년은 소득 무관 II유형'이라는 놓치기 쉬운 조건을 짚은 점은 차별점이다. 하지만 독자가 가장 먼저 묻는 '중위소득 60%가 우리 집 기준 월 얼마냐'에 답이 없어 스스로 판정할 수 없다. 온라인 신청처(사이트명)도 없다. 리서치에 없다면 공식 출처(고용노동부) 검색으로 보완하고 출처를 적어야 90점. seo 85: 제목 앞 검색어·숫자, 질문형 h2, FAQ 4개 충족. 'I유형/II유형'과 '1유형/2유형' 검색 표기를 본문에 같이 써 주면 롱테일에 유리하다. readability 83: 결론이 첫 문단에 있고 문단이 짧다. 표 셀 문장이 길어 모바일 가독성이 떨어지고, 'I유형 선발형' 행이 '요건심사형과 같은 기준' 반복으로 정보가 흐리다. compliance 90: 과장 없음, 광고 없음. '마감 걱정 없이 지금 바로'는 무난하지만 약간의 행동 유도 문구다."
+ },
+ "source_id": "benefit:149200005007",
+ "region": "전국",
+ "kind": "지원금",
+ "sources": [
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007",
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007",
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007",
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007",
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007",
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007",
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007",
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007",
+  "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797786&bnefType=all&svcId=149200005007"
+ ],
+ "status": "pending",
+ "published": {},
+ "attempts": {},
+ "schedule": {
+  "blogger": "2027-01-02T13:30+09:00",
+  "threads": "2027-01-02T16:20+09:00",
+  "instagram": "2027-01-02T23:00+09:00",
+  "naver": "2027-01-03T00:00+09:00"
+ },
+ "created_at": "2027-01-02T06:54+09:00",
+ "auto_ok": false,
+ "cards": [
+  "queue/2027-01-02-national-2/card_01.jpg",
+  "queue/2027-01-02-national-2/card_02.jpg",
+  "queue/2027-01-02-national-2/card_03.jpg",
+  "queue/2027-01-02-national-2/card_04.jpg",
+  "queue/2027-01-02-national-2/card_05.jpg",
+  "queue/2027-01-02-national-2/card_06.jpg",
+  "queue/2027-01-02-national-2/card_07.jpg",
+  "queue/2027-01-02-national-2/card_08.jpg",
+  "queue/2027-01-02-national-2/card_09.jpg"
+ ],
+ "card_types": [
+  "cover",
+  "hook",
+  "table",
+  "point",
+  "warning",
+  "number",
+  "point",
+  "check",
+  "cta"
+ ],
+ "blog_images": [
+  "queue/2027-01-02-national-2/blogimg_01.jpg",
+  "queue/2027-01-02-national-2/blogimg_02.jpg",
+  "queue/2027-01-02-national-2/blogimg_03.jpg",
+  "queue/2027-01-02-national-2/blogimg_04.jpg",
+  "queue/2027-01-02-national-2/blogimg_05.jpg",
+  "queue/2027-01-02-national-2/blogimg_06.jpg",
+  "queue/2027-01-02-national-2/blogimg_07.jpg",
+  "queue/2027-01-02-national-2/blogimg_08.jpg",
+  "queue/2027-01-02-national-2/blogimg_09.jpg"
+ ],
+ "issue": 48
+}
